@@ -12,6 +12,7 @@
 | Carpeta | Contenido |
 |---|---|
 | `notebooks/avances/` | Notebooks de avance por entrega, ya ejecutados (se leen directamente en GitHub) |
+| `notebooks/entregas_anteriores/` | Entregas de las semanas 6, 7 y 8 (EDA y feature engineering, importancia de variables y matriz de consistencia, sensibilidad del learning rate) |
 | `notebooks/campanas_colab/` | Notebooks de Google Colab de las campañas de entrenamiento y evaluación (hiperparámetros, ablaciones, TD3 inicial, híbridos H1.2 y H3) |
 | `experimentos/guarda_riel/` | Exploratorio: protección de riel en los híbridos |
 | `experimentos/ddpg_vs_td3/` | Exploratorio: comparación estandarizada DDPG vs TD3 con 8 semillas |
