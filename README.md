@@ -3,17 +3,60 @@
 **Universidad Nacional de Ingeniería (UNI) — Facultad de Ingeniería Industrial y de Sistemas**
 **Maestría en Inteligencia Artificial — Trabajo de Investigación II (2026-2)**
 
+**Título:** Evaluación comparativa de la robustez y generalización de DDPG autónomo, DDPG–LQR y DDPG–ISMC en el péndulo invertido Cart-Pole bajo incertidumbres dinámicas y perturbaciones externas
+
 **Autores:** Franklin Enrique Alegría Barboza y José Luis Espinoza Chamaya
 
-## Contenido de esta rama
+## Qué hay en este repositorio
 
 | Carpeta | Contenido |
 |---|---|
-| `notebooks/entregas_anteriores/semana06_feature_engineering/` | Semana 6: EDA, feature engineering, baseline y variantes |
-| `notebooks/entregas_anteriores/semana07_importancia_matriz/` | Semana 7: importancia de variables y matriz de consistencia |
-| `notebooks/entregas_anteriores/semana08_optimizacion_ddpg/` | Semana 8: sensibilidad del learning rate en DDPG |
-| `notebooks/campanas_colab/` | Semana 9: notebooks de Colab de las campañas (hiperparámetros, ablaciones, TD3 inicial, híbridos H1.2 y H3) |
-| `docs/` | Semana 9: informe parcial (PDF) |
+| `notebooks/avances/` | Notebooks de avance por entrega, ya ejecutados (se leen directamente en GitHub) |
+| `notebooks/entregas_anteriores/` | Entregas de las semanas 6, 7 y 8 (EDA y feature engineering, importancia de variables y matriz de consistencia, sensibilidad del learning rate) |
+| `notebooks/campanas_colab/` | Notebooks de Google Colab de las campañas de entrenamiento y evaluación (hiperparámetros, ablaciones, TD3 inicial, híbridos H1.2 y H3) |
+| `experimentos/guarda_riel/` | Exploratorio: protección de riel en los híbridos |
+| `experimentos/ddpg_vs_td3/` | Exploratorio: comparación estandarizada DDPG vs TD3 con 8 semillas |
+| `docs/` | Informe parcial (PDF) |
 | `historico/` | Archivos iniciales del repositorio (octubre de 2026) |
 
-Cada entrega del curso tiene su propia rama (`semana-06-…`, `semana-07-…`, …); `main` contiene la versión más reciente.
+## Ramas: una por entrega semanal
+
+| Rama | Entrega |
+|---|---|
+| `semana-06-feature-engineering` | EDA, feature engineering, baseline y variantes |
+| `semana-07-importancia-matriz` | Importancia de variables y matriz de consistencia |
+| `semana-08-optimizacion-ddpg` | Sensibilidad del learning rate en DDPG |
+| `semana-09-informe-parcial` | Informe parcial y notebooks de las campañas |
+| `semana-11-mejora-modelo` | Mejora del modelo: otro algoritmo, otra arquitectura y protección de riel |
+
+Cada rama contiene el repositorio tal como quedó en esa entrega; `main` contiene la versión más reciente.
+
+## Avance más reciente (semana 11)
+
+[`notebooks/avances/Avance_semana11_mejora_modelo.ipynb`](notebooks/avances/Avance_semana11_mejora_modelo.ipynb)
+
+1. **Modelo base (DDPG autónomo):** 3 de 8 políticas resuelven la tarea completa; las otras 5, no.
+2. **Otro algoritmo (TD3):** en una comparación estandarizada con 8 semillas no mejora a DDPG de forma reproducible.
+3. **Otra arquitectura (híbridos):** DDPG–LQR y DDPG–ISMC elevan la estabilidad de 42,5 s a 100,9 s en condición nominal.
+4. **Diagnóstico:** 71 de 75 fallos de los híbridos son salidas de riel durante el levantamiento.
+5. **Mejora exploratoria (protección de riel):** éxito de 89 % a 99 % sin reentrenar; no significativa con 8 políticas.
+
+## Resultados de la tesis hasta la fecha (experimentos E1–E4)
+
+| Hipótesis | Resultado | Decisión |
+|---|---|---|
+| H1 — variabilidad de DDPG | 3 de 8 políticas competentes | Respaldada |
+| H2 — híbridos frente a DDPG | +45,5 s (DDPG–LQR) y +47,0 s (DDPG–ISMC) | Respaldada |
+| H3 — incertidumbres individuales | Sin efecto significativo | No respaldada |
+| H4 — interacciones | Menores de 1 s | No respaldada |
+| H5 — generalización (E5) | Pendiente | — |
+
+## Entorno
+
+Entrenamiento original en Google Colab (Python 3.13, PyTorch 2.14.1). Evaluación en un entorno estandarizado: Python 3.15.2, PyTorch 2.15.0, Stable-Baselines3 2.9.2, Gymnasium 1.4.0, NumPy 2.5.5.
+
+## Alcances
+
+Todo el estudio es en simulación; no incluye un prototipo físico ni una certificación formal de estabilidad global. El paquete de simulación de la evaluación, las políticas entrenadas y los archivos de episodios no se publican aquí mientras la tesis esté en desarrollo.
+
+Lima, Perú — 2026
