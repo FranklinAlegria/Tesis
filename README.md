@@ -11,6 +11,7 @@
 |---|---|
 | `notebooks/entregas_anteriores/semana06_feature_engineering/` | Semana 6: EDA, feature engineering, baseline y variantes |
 | `notebooks/entregas_anteriores/semana07_importancia_matriz/` | Semana 7: importancia de variables y matriz de consistencia |
+| `notebooks/entregas_anteriores/semana08_optimizacion_ddpg/` | Semana 8: sensibilidad del learning rate en DDPG |
 | `historico/` | Archivos iniciales del repositorio (octubre de 2026) |
 
 Cada entrega del curso tiene su propia rama (`semana-06-…`, `semana-07-…`, …); `main` contiene la versión más reciente.
