@@ -16,7 +16,7 @@
 | `notebooks/campanas_colab/` | Notebooks de Google Colab de las campañas de entrenamiento y evaluación (hiperparámetros, ablaciones, TD3 inicial, híbridos H1.2 y H3) |
 | `experimentos/guarda_riel/` | Exploratorio: protección de riel en los híbridos |
 | `experimentos/ddpg_vs_td3/` | Exploratorio: comparación estandarizada DDPG vs TD3 con 8 semillas |
-| `docs/` | Informe parcial (PDF) |
+| `docs/` | Plan de tesis (presentado el 26/11/2026) e informe parcial, en PDF |
 | `historico/` | Archivos iniciales del repositorio (octubre de 2026) |
 
 ## Ramas: una por entrega semanal
