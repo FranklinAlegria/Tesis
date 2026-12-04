@@ -1,0 +1,94 @@
+{
+ "sobreajuste_instancias_K": {
+  "descripcion": "G_K(160K) - G_K(120K): cambio de la brecha al pasar a ver las instancias K",
+  "media": 0.005745647870646404,
+  "positivas": 0,
+  "negativas": 0,
+  "p": 0.828125,
+  "G_K_160K_media": -0.0139203574203589,
+  "G_K_160K_p": 0.5
+ },
+ "sobreajuste_instancias_K2": {
+  "descripcion": "G_K2(120K) - G_K2(80K)",
+  "media": 3.1827896825396813,
+  "positivas": 2,
+  "negativas": 1,
+  "p": 0.28125
+ },
+ "sobreajuste_instancias_K_retorno": {
+  "media": 1501.4696185665223,
+  "positivas": 7,
+  "negativas": 5,
+  "p": 0.10400390625
+ },
+ "seleccion": {
+  "V_menos_I_media": -0.06566666666666753,
+  "p": 0.0625,
+  "coincide_con_mejor_I": 8,
+  "perdida_media": 0.0
+ },
+ "robustez": {
+  "40K": {
+   "media": 0.010833333333333334,
+   "p": 0.25
+  },
+  "80K": {
+   "media": 2.1041666666666665,
+   "p": 0.9375
+  },
+  "120K": {
+   "media": 1.755,
+   "p": 0.3671875
+  },
+  "160K": {
+   "media": -0.08,
+   "p": 0.125
+  }
+ },
+ "inestabilidad": {
+  "adquieren_alguna_vez": [
+   801,
+   802,
+   803,
+   901,
+   902,
+   2002,
+   2003
+  ],
+  "pierden_despues": [
+   801,
+   803,
+   901,
+   902,
+   2002,
+   2003
+  ],
+  "pierden_y_recuperan": [
+   803,
+   901
+  ]
+ },
+ "critico": {
+  "media_Q_menos_G_por_checkpoint": {
+   "40K": 533.8822233684147,
+   "80K": 669.2650485040497,
+   "120K": 742.026885668272,
+   "160K": 964.787419400153
+  },
+  "corr_QmG_vs_Smax_sin_posicion": -0.4107674289933767,
+  "QmG_con_habilidad": 288.866725298759,
+  "QmG_sin_habilidad": 873.6982838807102,
+  "n_con": 12,
+  "n_sin": 36
+ },
+ "recompensa": {
+  "retorno_medio_estricto": 46413.23152770151,
+  "n_estricto": 76,
+  "retorno_medio_solo_sin_posicion": 35940.61839274426,
+  "n_solo_sin_posicion": 172,
+  "retorno_medio_ninguno": 7762.8662732146295,
+  "n_ninguno": 712,
+  "corr_retorno_Smax": 0.4681680099183179,
+  "corr_retorno_Smax_sin_posicion": 0.7124761676606612
+ }
+}

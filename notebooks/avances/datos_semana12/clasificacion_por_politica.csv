@@ -1,0 +1,13 @@
+train_seed,punto_elegido,secuencia,I_40K,I_80K,I_120K,I_160K,sin_pos_40K,sin_pos_80K,sin_pos_120K,sin_pos_160K,vertical_40K,vertical_80K,vertical_120K,vertical_160K,patron
+801,120K,N N P N,0.0,0.0,0.3,0.0,0.0,0.0,109.6,0.0,0.0,73.0,97.0,0.0,pierde la habilidad entre 120K y 160K; estabiliza sin centrar el carro
+802,160K,N P P P,0.0,0.0,0.0,0.0,0.0,96.9,108.2,113.7,9.0,83.0,92.0,96.0,estabiliza sin centrar el carro; sin perdidas
+803,160K,N E N E,0.0,82.4,0.0,112.6,0.0,104.2,0.0,112.6,0.0,96.0,0.0,97.0,pierde la habilidad entre 80K y 120K; la recupera al final
+901,160K,N P N E,0.0,0.0,0.9,112.6,0.0,109.1,0.9,112.7,6.0,92.0,98.0,96.0,pierde la habilidad entre 80K y 120K; la recupera al final
+902,80K,N E N N,0.0,114.6,0.0,0.0,0.0,114.6,18.6,0.0,0.0,98.0,17.0,6.0,pierde la habilidad entre 80K y 120K
+903,120K,N N N N,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.0,0.0,48.0,98.0,no adquiere la habilidad en ningun punto (ambos bajos)
+904,160K,N N N N,0.0,0.0,0.0,0.4,0.0,0.0,1.3,0.4,10.0,0.0,67.0,44.0,no adquiere la habilidad en ningun punto (ambos bajos)
+905,120K,N N N N,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,63.0,6.0,no adquiere la habilidad en ningun punto (ambos bajos)
+2001,160K,N N N N,0.0,0.0,0.0,4.5,0.0,0.0,0.0,6.4,5.0,0.0,6.0,97.0,no adquiere la habilidad en ningun punto (ambos bajos)
+2002,120K,N N P N,0.0,0.0,0.0,0.0,0.0,0.0,113.0,0.0,0.0,5.0,96.0,6.0,pierde la habilidad entre 120K y 160K; estabiliza sin centrar el carro
+2003,120K,N P P N,0.0,1.3,1.3,0.0,0.0,105.8,108.0,0.0,0.0,93.0,98.0,0.0,pierde la habilidad entre 120K y 160K; estabiliza sin centrar el carro
+2004,160K,N N N N,0.0,0.0,0.0,0.0,0.0,0.0,2.1,28.7,2.0,68.0,94.0,82.0,no adquiere la habilidad en ningun punto (ambos bajos)

@@ -1,0 +1,5 @@
+checkpoint,S_max estricto,S_max sin posicion,"carro dentro de 0,20 m (%)",pendulo cerca de la vertical (%),exito levantamiento sin posicion,salidas de riel,retorno R2,Q - G
+40000,0.002,0.007,23.41,2.657,0.0,0.167,2396.659,533.882
+80000,16.522,44.219,23.639,50.589,0.413,0.038,16976.291,669.265
+120000,0.204,38.468,18.313,64.504,0.446,0.054,24312.77,742.027
+160000,19.181,31.231,29.407,52.265,0.354,0.133,19799.083,964.787

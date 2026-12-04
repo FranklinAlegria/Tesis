@@ -28,25 +28,27 @@
 | `semana-08-optimizacion-ddpg` | Sensibilidad del learning rate en DDPG |
 | `semana-09-informe-parcial` | Informe parcial y notebooks de las campañas |
 | `semana-11-mejora-modelo` | Mejora del modelo: otro algoritmo, otra arquitectura y protección de riel |
+| `semana-12-ultimo-sprint` | Último sprint: 12 políticas, ablación del frenado de riel, diagnóstico de sobreajuste; matriz de consistencia y operacionalización revisadas |
 
 Cada rama contiene el repositorio tal como quedó en esa entrega; `main` contiene la versión más reciente.
 
-## Avance más reciente (semana 11)
+## Avance más reciente (semana 12)
 
-[`notebooks/avances/Avance_semana11_mejora_modelo.ipynb`](notebooks/avances/Avance_semana11_mejora_modelo.ipynb)
+[`notebooks/avances/Avance_semana12_ultimo_sprint.ipynb`](notebooks/avances/Avance_semana12_ultimo_sprint.ipynb) y [`docs/Matriz_Consistencia_Operacionalizacion_semana12.pdf`](docs/Matriz_Consistencia_Operacionalizacion_semana12.pdf)
 
-1. **Modelo base (DDPG autónomo):** 3 de 8 políticas resuelven la tarea completa; las otras 5, no.
-2. **Otro algoritmo (TD3):** en una comparación estandarizada con 8 semillas no mejora a DDPG de forma reproducible.
-3. **Otra arquitectura (híbridos):** DDPG–LQR y DDPG–ISMC elevan la estabilidad de 42,5 s a 100,9 s en condición nominal.
-4. **Diagnóstico:** 71 de 75 fallos de los híbridos son salidas de riel durante el levantamiento.
-5. **Mejora exploratoria (protección de riel):** éxito de 89 % a 99 % sin reentrenar; no significativa con 8 políticas.
+1. **Muestra ampliada a 12 políticas** y E1–E4 con el código congelado (12 402 episodios, idénticos a la versión anterior para las 8 originales).
+2. **Frenado de riel en los híbridos:** elimina las salidas de riel y aporta +8,2 s por política, no significativo (p = 0,0625); se reporta como campaña complementaria.
+3. **Diagnóstico de DDPG:** no hay sobreajuste (a instancias de entrenamiento, a las semillas de selección ni a la planta nominal); el límite es la inestabilidad del aprendizaje: 6 de las 7 políticas que alguna vez estabilizan pierden la habilidad en un punto de control posterior.
+4. **Matriz de consistencia y operacionalización** revisadas para 12 políticas, con los resultados de E1–E4.
+
+Entrega anterior (semana 11): [`notebooks/avances/Avance_semana11_mejora_modelo.ipynb`](notebooks/avances/Avance_semana11_mejora_modelo.ipynb)
 
 ## Resultados de la tesis hasta la fecha (experimentos E1–E4)
 
 | Hipótesis | Resultado | Decisión |
 |---|---|---|
-| H1 — variabilidad de DDPG | 3 de 8 políticas competentes | Respaldada |
-| H2 — híbridos frente a DDPG | +45,5 s (DDPG–LQR) y +47,0 s (DDPG–ISMC) | Respaldada |
+| H1 — variabilidad de DDPG | 3 de 12 políticas competentes (25 %) | Respaldada en el umbral |
+| H2 — híbridos frente a DDPG | +53,6 s (DDPG–LQR) y +54,9 s (DDPG–ISMC) | Respaldada |
 | H3 — incertidumbres individuales | Sin efecto significativo | No respaldada |
 | H4 — interacciones | Menores de 1 s | No respaldada |
 | H5 — generalización (E5) | Pendiente | — |
