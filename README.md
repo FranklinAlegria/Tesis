@@ -38,7 +38,7 @@ Cada rama contiene el repositorio tal como quedó en esa entrega; `main` contien
 
 1. **Muestra ampliada a 12 políticas** y E1–E4 con el código congelado (12 402 episodios, idénticos a la versión anterior para las 8 originales).
 2. **Frenado de riel en los híbridos:** elimina las salidas de riel y aporta +8,2 s por política, no significativo (p = 0,0625); se reporta como campaña complementaria.
-3. **Diagnóstico de DDPG:** no hay sobreajuste (a instancias de entrenamiento, a las semillas de selección ni a la planta nominal); el límite es la inestabilidad del aprendizaje: 6 de las 7 políticas que alguna vez estabilizan pierden la habilidad en un punto de control posterior.
+3. **Diagnóstico de DDPG:** no se encontró evidencia sistemática de sobreajuste en las condiciones experimentales evaluadas (a instancias de entrenamiento, a las semillas de selección ni a la planta nominal); el bajo desempeño se asocia con la inestabilidad del aprendizaje: 6 de las 7 políticas que alguna vez estabilizan pierden la habilidad en un punto de control posterior.
 4. **Matriz de consistencia y operacionalización** revisadas para 12 políticas, con los resultados de E1–E4.
 
 Entrega anterior (semana 11): [`notebooks/avances/Avance_semana11_mejora_modelo.ipynb`](notebooks/avances/Avance_semana11_mejora_modelo.ipynb)
