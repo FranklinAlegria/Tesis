@@ -28,4 +28,4 @@ El respaldo energético no añade nada sobre la guarda (diferencia ≈ 0 s).
 - Ejecutado en un entorno Linux de trabajo (PyTorch 2.15.0), no en `cartpole_v14`; las cifras oficiales exigen repetirlo en la laptop.
 - No se ha probado con RK4 ni en configuraciones reservadas.
 
-Archivos: `guarda_respaldo.py` (controlador y corrida). Requiere el paquete de simulación `ct` y los puntos de control de las políticas, que no se publican en este repositorio (variables de entorno `CT_DIR` y `MODELOS_DIR`). Los resultados se muestran en `notebooks/avances/Avance_semana11_mejora_modelo.ipynb`.
+Archivos: `guarda_respaldo.py` (controlador y corrida). Requiere el paquete de simulación `ct` y los puntos de control de las políticas, que no se publican en este repositorio (variables de entorno `CT_DIR` y `MODELOS_DIR`). Los resultados se muestran en [`entregas/semana-11-mejora-modelo/Avance_semana11_mejora_modelo.ipynb`](../../entregas/semana-11-mejora-modelo/Avance_semana11_mejora_modelo.ipynb).

@@ -8,4 +8,4 @@
 
 Uso: doble clic en `CORRER_DESCRIPTIVOS_E5.bat` (entorno `cartpole_v14`). Tarda unos segundos. Las salidas quedan en `resultados\`.
 
-Los registros por episodio y el paquete de simulación no se publican en este repositorio. Las tablas y la interpretación están en [`docs/semana13/Ultimo_sprint_semana13.md`](../../docs/semana13/Ultimo_sprint_semana13.md).
+Los registros por episodio y el paquete de simulación no se publican en este repositorio. Las tablas y la interpretación están en [`entregas/semana-13-ultimo-sprint/Ultimo_sprint_semana13.md`](../../entregas/semana-13-ultimo-sprint/Ultimo_sprint_semana13.md).

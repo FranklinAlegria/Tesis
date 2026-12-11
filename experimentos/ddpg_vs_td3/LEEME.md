@@ -16,4 +16,4 @@ Uso: doble clic en `CORRER_DDPG_vs_TD3.bat` (entorno `cartpole_v14`, 8 procesos)
 | Con LQR | 101,8 s | 80,4 s | −21,5 s | 0,40 |
 | Con ISMC | 101,8 s | 80,4 s | −21,5 s | 0,40 |
 
-TD3 no mejora a DDPG de forma reproducible. El paquete `ct` y las políticas entrenadas no se publican en este repositorio; las tablas y figuras están en `notebooks/avances/Avance_semana11_mejora_modelo.ipynb`.
+TD3 no mejora a DDPG de forma reproducible. El paquete `ct` y las políticas entrenadas no se publican en este repositorio; las tablas y figuras están en [`entregas/semana-11-mejora-modelo/Avance_semana11_mejora_modelo.ipynb`](../../entregas/semana-11-mejora-modelo/Avance_semana11_mejora_modelo.ipynb).
