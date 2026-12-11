@@ -1,7 +1,9 @@
 # Último sprint (semanas 13–14): prueba reservada de generalización E5, análisis de errores y mejoras propuestas
 
 **Trabajo de Investigación II — Maestría en Inteligencia Artificial, FIIS-UNI (2026-2)**
+
 **Autores:** Franklin Enrique Alegría Barboza y José Luis Espinoza Chamaya
+
 **Fecha:** 11/12/2026
 
 ## 1. Experimento del sprint y punto de comparación
