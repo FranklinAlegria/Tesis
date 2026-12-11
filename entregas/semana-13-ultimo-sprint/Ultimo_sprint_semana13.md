@@ -131,6 +131,7 @@ Ninguna se ejecutó en este sprint: la asesora dio por concluida la fase experim
 
 | Evidencia | Ubicación |
 |---|---|
+| Notebook ejecutado con las tablas y figuras de este informe | [`Avance_semana13_ultimo_sprint.ipynb`](Avance_semana13_ultimo_sprint.ipynb), que lee las tablas agregadas de [`datos_semana13/`](datos_semana13/) |
 | Programa de descriptivos y figura | [`experimentos/e5_descriptivos/descriptivos_E5.py`](../../experimentos/e5_descriptivos/descriptivos_E5.py) y [`CORRER_DESCRIPTIVOS_E5.bat`](../../experimentos/e5_descriptivos/CORRER_DESCRIPTIVOS_E5.bat) |
 | Figura | [`fig_E5_generalizacion.png`](fig_E5_generalizacion.png) |
 | Registros por episodio | `D_episodios.csv` (Euler) y su réplica RK4. Huella SHA-256 del archivo Euler: `d44698f9…84c86d698f7` |

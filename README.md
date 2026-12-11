@@ -37,7 +37,7 @@ Cada carpeta tiene un README con lo que se pidió, la calificación y los archiv
 
 ## Avance más reciente (semana 13)
 
-[`entregas/semana-13-ultimo-sprint/Ultimo_sprint_semana13.md`](entregas/semana-13-ultimo-sprint/Ultimo_sprint_semana13.md)
+[`entregas/semana-13-ultimo-sprint/Avance_semana13_ultimo_sprint.ipynb`](entregas/semana-13-ultimo-sprint/Avance_semana13_ultimo_sprint.ipynb) (notebook ejecutado) e informe en [`Ultimo_sprint_semana13.md`](entregas/semana-13-ultimo-sprint/Ultimo_sprint_semana13.md)
 
 1. **Prueba reservada E5** (generalización y robustez), ejecutada una sola vez el 08/12/2026 con las políticas y el código congelados y una semilla entregada por la asesora después de firmar el acta de congelación: 1 824 episodios en 12 configuraciones no usadas para el desarrollo.
 2. **H5 respaldada:** ventaja de +38,6 s (DDPG–LQR) y +25,0 s (DDPG–ISMC) sobre DDPG autónomo, p (Holm) = 0,0010; se mantiene con RK4 y sin la condición de posición del carro.
