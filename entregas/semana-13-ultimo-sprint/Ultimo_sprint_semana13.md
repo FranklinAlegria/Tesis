@@ -80,13 +80,13 @@ Estabilidad estricta máxima media (s), Euler:
 
 Esfuerzo y saturación corresponden a Euler. Con latencia de hasta 40 ms, el esfuerzo es de 3 341, 900 y 889 N²·s, y la saturación de 13,6 %, 10,7 % y 10,6 %, en el mismo orden.
 
-- **DDPG–LQR** es la única arquitectura que tolera el retardo. Por configuración (Euler) alcanza el éxito en 18, 18, 11 y 17 de 24 episodios en X3, X4, X5 y X6.
+- **DDPG–LQR** es la única arquitectura que alcanza el umbral con latencia alta, y solo en parte de los episodios. Por configuración (Euler) alcanza el éxito en 18, 18, 11 y 17 de 24 episodios en X3, X4, X5 y X6.
 - **DDPG–LQR, X5** es su peor caso, porque combina el 65 % de la masa, el 90 % de la gravedad y 80 ms de latencia.
 - **DDPG–ISMC** pierde toda su ventaja con el retardo: el esfuerzo y la saturación se acercan a los de DDPG autónomo. Esto es coherente con la sensibilidad conocida del control por modos deslizantes al retardo (el *chattering* se amplifica). En E5 no se aisló la causa: X3 y X4 extrapolan solo la latencia, pero no aíslan causalmente su efecto.
 
 ### 4.3 Por política
 
-- **Origen del error en el actor DDPG:** la política 904 falla con las tres arquitecturas (S ≤ 2,7 s). Su error viene del actor DDPG común y no del supervisor clásico.
+- **Origen del error en el actor DDPG:** la política 904 falla con las tres arquitecturas (S ≤ 2,7 s). Es compatible con que el fallo esté en el levantamiento, que depende de la política DDPG compartida; no se demostró episodio por episodio.
 - **Éxitos de DDPG autónomo:** se concentran en 3 políticas (803, 901 y 902); las otras 9 tienen S menor de 5 s. Coincide con la proporción de políticas competentes de H1 (3 de 12): es la variabilidad entre semillas de entrenamiento.
 - **Ventaja por cohorte:** es mayor en las 4 políticas añadidas en la semana 12 (+48,3 s con LQR y +34,0 s con ISMC) que en las 8 originales (+33,7 s y +20,5 s). Con solo 4 políticas, la diferencia en el subgrupo añadido no es significativa (p = 0,25).
 
@@ -100,8 +100,8 @@ Esfuerzo y saturación corresponden a Euler. Con latencia de hasta 40 ms, el esf
 | Se recuperan más tarde | 0 | 4 | 0 |
 | No se recuperan | 0 | 4 | 0 |
 
-- **Salidas del riel:** son similares en las tres arquitecturas (13–14 %), así que no explican la diferencia entre ellas.
-- **Falla dominante:** no alcanzar la estabilización (no lograr el balanceo), no perderla después del pulso.
+- **Salidas del riel:** son similares en las tres arquitecturas (13–14 %). Es compatible con que ocurran durante el levantamiento, que es la fase que comparten; no se revisó la traza de cada episodio, así que no se demuestra esa causa.
+- **Recuperación:** entre los episodios estables antes del pulso, casi todos se recuperan (100 %, 96 % y 100 % en 15 s o menos). La diferencia entre arquitecturas está sobre todo en cuántos episodios llegan a ser estables antes del pulso.
 
 ### 4.5 Sensibilidad al integrador
 
