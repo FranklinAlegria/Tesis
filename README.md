@@ -22,7 +22,8 @@
 | 10 | — | — | — | Sin entregable |
 | 11 | Mejora del modelo: otro algoritmo, otra arquitectura y protección de riel | [`entregas/semana-11-mejora-modelo`](entregas/semana-11-mejora-modelo) | `semana-11-mejora-modelo` | 19 |
 | 12 | Último sprint y matriz de consistencia revisada | [`entregas/semana-12-ultimo-sprint`](entregas/semana-12-ultimo-sprint) | `semana-12-ultimo-sprint` | 18 |
-| 13 | Mejoras al último sprint: prueba reservada E5 y análisis de errores | [`entregas/semana-13-ultimo-sprint`](entregas/semana-13-ultimo-sprint) | `semana-13-ultimo-sprint` | Pendiente |
+| 13 | Mejoras al último sprint: prueba reservada E5 y análisis de errores | [`entregas/semana-13-ultimo-sprint`](entregas/semana-13-ultimo-sprint) | `semana-13-ultimo-sprint` | 20 |
+| 14 | Últimas mejoras: selección entre 32 puntos de control de DDPG | [`entregas/semana-14-ultimas-mejoras`](entregas/semana-14-ultimas-mejoras) | `semana-14-ultimas-mejoras` | Pendiente |
 
 Cada carpeta tiene un README con lo que se pidió, la calificación y los archivos entregados. Cada rama conserva el repositorio tal como quedó en esa entrega; `main` contiene la versión más reciente. Las ramas de las semanas 6 a 12 se crearon con la organización anterior (carpeta `notebooks/`) y no se modificaron, para que los enlaces entregados sigan funcionando. La rama `avance-semana-11` es una versión preliminar de la semana 11.
 
@@ -35,7 +36,15 @@ Cada carpeta tiene un README con lo que se pidió, la calificación y los archiv
 | `docs/` | Plan de tesis presentado el 26/11/2026 (PDF) |
 | `historico/` | Archivos iniciales del repositorio (octubre de 2026) |
 
-## Avance más reciente (semana 13)
+## Avance más reciente (semana 14)
+
+[`entregas/semana-14-ultimas-mejoras/Avance_semana14_ultimas_mejoras.ipynb`](entregas/semana-14-ultimas-mejoras/Avance_semana14_ultimas_mejoras.ipynb) (notebook ejecutado)
+
+1. **Mejora de la línea base DDPG por selección:** con las mismas doce ejecuciones de entrenamiento, elegir entre 32 puntos de control (cada 5 000 pasos) en lugar de 4 eleva las ejecuciones competentes de 2 a 9 de 12 (prueba exacta de McNemar, p = 0,016) y la estabilidad estricta media de 19,3 a 80,6 s.
+2. **La habilidad se adquiere y se pierde:** las doce ejecuciones estabilizan el péndulo en algún punto, pero a los 160 000 pasos ninguna cumple el criterio estricto.
+3. **Alcance:** diagnóstico exploratorio; mejora la selección del modelo, no el aprendizaje, y no reemplaza las políticas congeladas de la tesis.
+
+## Semana 13
 
 [`entregas/semana-13-ultimo-sprint/Avance_semana13_ultimo_sprint.ipynb`](entregas/semana-13-ultimo-sprint/Avance_semana13_ultimo_sprint.ipynb) (notebook ejecutado) e informe en [`Ultimo_sprint_semana13.md`](entregas/semana-13-ultimo-sprint/Ultimo_sprint_semana13.md)
 
